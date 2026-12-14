@@ -1,25 +1,71 @@
-# Pennywise
+# Pennywise – Personal Expense Tracker
 
-Full-stack personal expense tracker built with **React + Vite + Tailwind CSS** on the frontend and **Express + SQLite (`node:sqlite`)** on the backend.
+Pennywise is a full-stack personal expense tracking application designed to help users manage expenses, monitor spending habits, and stay within monthly budgets.
 
 ## Features
-- **Authentication**: Sign In and Create Account pages with scrypt password hashing, JWT sessions, and a one-click demo account (`alex@pennywise.io` / `pennywise123`).
-- **Dashboard**: Live KPI cards (YTD total, monthly spend vs. prior month, today's spend, transaction count), 6-month bar chart, category donut chart, cumulative spending trend line, recent activity feed, and recent transactions table.
-- **Transactions**: Full search, category filter, date range filter, sorting, pagination, loading skeleton state, empty state, CSV export, and Add/Edit/Delete expense modals.
-- **Categories**: 8 expense categories with live monthly spend, transaction counts, budget utilization progress bars, and editable monthly budgets.
-- **Reports**: Period selector (`Last 3 Months`, `Prior 3 Months`, `Rolling 12 Months`), summary metrics, monthly statement breakdown, and CSV export.
-- **Profile / Settings**: Update full name, email, avatar, monthly spending target, and account password.
 
-## Running Locally
+- Secure user registration and login
+- Personal expense management (Create, Read, Update, Delete)
+- Search, filter, and sort transactions
+- Dashboard with spending analytics
+- Category-wise expense tracking and budgets
+- Monthly spending reports
+- CSV expense export
+- Profile management and password updates
+- Indian Rupee (INR) currency formatting
+- Responsive dark fintech interface
 
-```powershell
-# Development (API on :3001 + Vite dev server on :5173)
-npm.cmd run dev
+## Technology Stack
 
-# Production build & start (serves built client + API on :3001)
-npm.cmd run build
-npm.cmd start
+**Frontend**
+- React
+- Vite
+- Tailwind CSS
 
-# Run backend API integration tests
-npm.cmd run test:api
+**Backend**
+- Node.js
+- Express.js
+- SQLite
+
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+cd client
+npm install
+cd ..
 ```
+
+Start the application:
+
+```bash
+npm run dev
+```
+
+## Testing
+
+```bash
+npm run test:api
+```
+
+## Production Build
+
+```bash
+cd client
+npm run build
+```
+
+## Security
+
+- Password hashing
+- Protected API routes
+- User-specific expense isolation
+- Environment variables excluded from Git
+
+---
+
+Developed as a full-stack expense tracking project.
+
+**Project:** Pennywise
