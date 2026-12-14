@@ -4,7 +4,9 @@ import { DatabaseSync } from 'node:sqlite';
 import { hashPassword } from './cryptoUtils.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-export const DEFAULT_DB_PATH = path.join(__dirname, 'pennywise.db');
+export const DEFAULT_DB_PATH = process.env.VERCEL
+  ? '/tmp/pennywise.db'
+  : path.join(__dirname, 'pennywise.db');
 
 export const DEFAULT_CATEGORIES = [
   { name: 'Food', budget: 12000, icon: 'restaurant', color: '#0F766E' },
